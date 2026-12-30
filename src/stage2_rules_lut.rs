@@ -1,0 +1,1 @@
+pub const CALIBRATION_WEIGHT: f64 = 0.72; pub const CALIBRATION_CEILING: f64 = 1000.0;

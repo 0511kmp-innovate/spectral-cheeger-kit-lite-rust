@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "009-spectral-graph-partitioning-and-cheeger",
+  "repoNumber": 9,
+  "stack": "rust",
+  "edition": "lite",
+  "pipelineStages": [
+    "Graph input",
+    "sparse Laplacian",
+    "eigensolver adapter",
+    "partition/cut scorer"
+  ],
+  "verificationStrategy": "Known partitions; eigen residuals; cut quality and scaling benchmarks",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}

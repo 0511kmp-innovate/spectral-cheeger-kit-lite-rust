@@ -1,0 +1,12 @@
+name: spectral-cheeger-kit-lite-ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run full verification suite
+        run: cargo test --locked || cargo test
